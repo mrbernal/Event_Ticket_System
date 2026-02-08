@@ -1,0 +1,8 @@
+(base) PS C:\Users\Magenta\Documents\Springboard\Data Engineering Track Bootcamp\Projects\Data Pipleine Mini Project> py event_ticket_system.py
+C:\Users\Magenta\Documents\Springboard\Data Engineering Track Bootcamp\Projects\Data Pipleine Mini Project\event_ticket_system.py:30: SAWarning: Unrecognized server version info '17.0.1050.2'.  Some SQL Server features may not function properly.r version info '17.0.1050.2'.  Some SQL Server features may not function properly.
+  with engine.connect() as connection:
+Database connection successful.
+Here are the most popular tickets in the past month (relative to latest date):
+- Christmas Spectacular
+- Carlisle Ford Nationals
+(base) PS C:\Users\Magenta\Documents\Springboard\Data Engineering Track Bootcamp\Projects\Data Pipleine Mini Project>
