@@ -42,7 +42,7 @@ def get_db_connection():
     try:
         return engine.raw_connection()
     except Exception as error:
-        print("Error while connecting to database for job tracker", error)
+        print("Error while connecting to database", error)
         return None
 
 
@@ -175,4 +175,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+
     main()
